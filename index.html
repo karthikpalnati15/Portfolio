@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palnati Karthik Reddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="glass-navbar">
+        <div class="logo">Palnati Karthik Reddy</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- Home Section -->
+    <section id="home" class="section">
+        <div class="home-container">
+            <div class="home-content">
+                <h1>Hello, I'm <br><span>Palnati Karthik Reddy</span></h1>
+                <p>Aspiring Software Engineer | Data Scientist | AI/ML Enthusiast</p>
+                <button onclick="scrollToSection('contact')" class="hire-btn">Hire Me</button>
+                <a href="Karthik_Software_Engineer.pdf" download="Karthik_Software_Engineer.pdf">
+                    <button type="button" class="resume-btn">
+                        Download Resume
+                    </button>
+                </a>
+            </div>
+
+            <div class="home-image">
+                <div class="image-ring">
+                    <img src="Profile_pic.jpeg" alt="Karthik Reddy" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I’m a Computer Science and Engineering student (B.Tech, graduated 2025)
+            with strong skills in Java, Python, JDBC, SQL Server, Amazon Web Services(AWS) development.<br><br>
+            I enjoy building secure, scalable backend applications and refining code
+            for precision and efficiency. With hands-on experience in Java Full Stack
+            Development, I combine backend expertise with frontend knowledge
+            (HTML, CSS, JavaScript) to deliver user-friendly solutions.<br><br>
+            My focus is on debugging, algorithmic problem solving, and database
+            integration, while continuously growing into a well-rounded backend developer.
+
+        </p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/palnati-karthik-reddy-8b39b1287/" target="_blank"
+                rel="noopener noreferrer">
+                <img src="linkedin.png" alt="LinkedIn">
+            </a>
+            <a href="https://www.instagram.com/karthikreddy.palnatii/" target="_blank" rel="noopener noreferrer">
+                <img src="instagram.png" alt="Instagram">
+            </a>
+            <a href="https://leetcode.com/u/Karthik_palnati123/" target="_blank" rel="noopener noreferrer">
+                <img src="leetcode.png" alt="LeetCode">
+            </a>
+        </div>
+    </section>
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>Programming Languages</h3>
+                <p>Python, Java, SQL</p>
+            </div>
+            <div class="skill-card">
+                <h3>Web Development</h3>
+                <p>HTML, CSS, JavaScript</p>
+            </div>
+            <div class="skill-card">
+                <h3>Data Science & ML</h3>
+                <p>Pandas, NumPy, Matplotlib</p>
+            </div>
+            <div class="skill-card">
+                <h3>Tools & Platforms</h3>
+                <p>Git, AWS, Eclipse, Jupyter Notebooks, VS Code</p>
+            </div>
+        </div>
+    </section>
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <h3>Object Detection</h3>
+                    </div>
+                    <div class="card-back">
+                        <p> Built with YOLO v8, improving detection speed and precision to streamline operational
+                            workflows,
+                            enhanced automation, cutting error rates and boosting efficiency in visual analysis.
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <h3>Online Booking System</h3>
+                    </div>
+                    <div class="card-back">
+                        <p> Designed a System that streamlined reservations, boosting customer satisfaction.
+                            Enabling instant reservations, enhances user experience.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <h3>CRUD Management Tool</h3>
+                    </div>
+                    <div class="card-back">
+                        <p> Developed a CRUD Tool that improved efficiency, cut overhead, and strengthened database
+                            reliability.
+                            Engineered a Tool to streamline operations and enhance reliability.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <div class="contact-container">
+            <form class="contact-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Your Number" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <div class="map-container">
+                <!-- Embed Google Maps -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d20191.480064582443!2d78.398532!3d17.492920000000012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sin!4v1773571691478!5m2!1sen!2sin"
+                    width="600" height="450" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
